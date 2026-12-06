@@ -4,6 +4,8 @@
 хемотаксис, деление, истощение среды и антибиотиковые диски. Физика считается
 на CPU в обычном JavaScript, рендер — Three.js и WebGL2.
 
+**Демо:** https://memovoff.github.io/petri/
+
 ![Рост колонии и зоны подавления](media/preview.gif)
 
 **Стек:** JavaScript, Three.js, WebGL2, Vite, Vitest. Без бэкенда и без сборки
